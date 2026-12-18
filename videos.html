@@ -266,6 +266,14 @@
         grid-column: 1 / -1;
         justify-self: center;
         width: calc((100% - 1rem) / 2);
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+        object-position: center;
+      }
+      .video-grid video:first-child:fullscreen {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
       }
       @media (max-width: 600px) {
         .video-grid video:first-child {
