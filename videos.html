@@ -262,7 +262,15 @@
         aspect-ratio: 16/9;
         background: #000;
       }
+      .video-grid video:first-child {
+        grid-column: 1 / -1;
+        justify-self: center;
+        width: calc((100% - 1rem) / 2);
+      }
       @media (max-width: 600px) {
+        .video-grid video:first-child {
+          width: 100%;
+        }
         .video-grid {
           grid-template-columns: 1fr;
         }
@@ -320,7 +328,7 @@
         }
       }
     </style>
-  <style>.poster-menu{display:flex;flex-wrap:wrap;gap:.25rem clamp(.15rem,1.2vw,1.2rem);justify-content:center}.poster-menu a{white-space:nowrap}@media(max-width:600px){.poster-menu a{font-size:.75rem;padding:.42rem;letter-spacing:.08em}main:not(:has(> section:not([hidden])))>.artist-credit{pointer-events:none}}</style><style>.feature{max-width:960px;margin:0 auto 2rem;text-align:center;padding:1rem}.feature h1{font:inherit;font-size:1.65rem;margin:0}.feature p{color:inherit;margin:.35rem 0 1rem}.feature video{display:block;width:100%;aspect-ratio:16/9;background:#000}.feature a{display:inline-block;margin-top:.6rem;color:#ef537e}</style><style>
+  <style>.poster-menu{display:flex;flex-wrap:wrap;gap:.25rem clamp(.15rem,1.2vw,1.2rem);justify-content:center}.poster-menu a{white-space:nowrap}@media(max-width:600px){.poster-menu a{font-size:.75rem;padding:.42rem;letter-spacing:.08em}main:not(:has(> section:not([hidden])))>.artist-credit{pointer-events:none}}</style><style>
 .poster-menu a{text-shadow:0 1px 3px #000,0 0 7px #000}
 .poster-menu{background:linear-gradient(90deg,transparent,#03040ac9 19%,#03040ac9 81%,transparent)}
 main:not(:has(> section:not([hidden]))) {height:auto;min-height:100svh;grid-template-rows:minmax(.5rem,1fr) auto auto minmax(.5rem,1fr) auto}
@@ -380,7 +388,8 @@ main:not(:has(> section:not([hidden])))>.artist-credit::after{display:none}
         ><a href="https://soundcloud.com/theeadversary">SoundCloud</a><a href="index.html#contact">Contact</a>
       </nav>
       <section aria-label="Thee Adversary live videos">
-        <article class="feature"><h1>Tourette&#8217;s</h1><p>Nirvana cover &middot; Live at The Cave</p><video src="https://mestanton9.github.io/mad-arab-studio-site/tourettes-web-draft.mp4" controls playsinline preload="metadata" aria-label="Thee Adversary performing Tourette&#8217;s at The Cave"></video><a href="https://soundcloud.com/theeadversary/tourettes-cover">Listen on SoundCloud &#8599;</a></article><div class="video-grid">
+        <div class="video-grid">
+          <video src="https://mestanton9.github.io/mad-arab-studio-site/tourettes-web-draft.mp4" controls playsinline preload="metadata" aria-label="Thee Adversary performing Tourette&#8217;s at The Cave"></video>
           <video
             controls
             playsinline
