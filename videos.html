@@ -320,7 +320,17 @@
         }
       }
     </style>
-  </head>
+  <style>.poster-menu{display:flex;flex-wrap:wrap;gap:.25rem clamp(.15rem,1.2vw,1.2rem);justify-content:center}.poster-menu a{white-space:nowrap}@media(max-width:600px){.poster-menu a{font-size:.75rem;padding:.42rem;letter-spacing:.08em}main:not(:has(> section:not([hidden])))>.artist-credit{pointer-events:none}}</style><style>.feature{max-width:960px;margin:0 auto 2rem;text-align:center;padding:1rem}.feature h1{font:inherit;font-size:1.65rem;margin:0}.feature p{color:inherit;margin:.35rem 0 1rem}.feature video{display:block;width:100%;aspect-ratio:16/9;background:#000}.feature a{display:inline-block;margin-top:.6rem;color:#ef537e}</style><style>
+.poster-menu a{text-shadow:0 1px 3px #000,0 0 7px #000}
+.poster-menu{background:linear-gradient(90deg,transparent,#03040ac9 19%,#03040ac9 81%,transparent)}
+main:not(:has(> section:not([hidden]))) {height:auto;min-height:100svh;grid-template-rows:minmax(.5rem,1fr) auto auto minmax(.5rem,1fr) auto}
+main:not(:has(> section:not([hidden])))>.artist-credit {position:static;grid-row:5;padding:.3rem 0 .6rem}
+main:not(:has(> section:not([hidden])))>.artist-credit img{display:block;width:min(190px,48vw)}
+main:not(:has(> section:not([hidden])))>.artist-credit::after{display:none}
+.gig .details{background:radial-gradient(ellipse closest-side,#030409ef 60%,#030409bc 90%,transparent 145%);padding:2rem .35rem}
+#shows h1{text-shadow:0 1px 4px black,0 0 14px black}
+@media(max-width:660px){.poster-menu{background:#040409aa}.gig .details{background:linear-gradient(#030409bf,#030409e6 75%,transparent)}}
+</style></head>
   <body>
     <main>
       <div class="poster">
@@ -365,12 +375,12 @@
       </div>
       <nav class="poster-menu" aria-label="Explore the site">
         <a href="index.html">Home</a><a href="index.html#photos">Photos</a
-        ><a href="index.html#flyers">Flyers</a
+        ><a href="index.html#shows">Show Dates</a><a href="index.html#flyers">Flyers</a
         ><a href="videos.html" aria-current="page">Videos</a
-        ><a href="index.html#contact">Contact</a>
+        ><a href="https://soundcloud.com/theeadversary">SoundCloud</a><a href="index.html#contact">Contact</a>
       </nav>
       <section aria-label="Thee Adversary live videos">
-        <div class="video-grid">
+        <article class="feature"><h1>Tourette&#8217;s</h1><p>Nirvana cover &middot; Live at The Cave</p><video src="https://mestanton9.github.io/mad-arab-studio-site/tourettes-web-draft.mp4" controls playsinline preload="metadata" aria-label="Thee Adversary performing Tourette&#8217;s at The Cave"></video><a href="https://soundcloud.com/theeadversary/tourettes-cover">Listen on SoundCloud &#8599;</a></article><div class="video-grid">
           <video
             controls
             playsinline
